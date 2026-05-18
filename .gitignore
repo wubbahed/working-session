@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node / TS
+node_modules/
+dist/
+.turbo/
+
+# SQLite
+apps/api/dev.db
+apps/api/dev.db-journal
+apps/api/dev.db-wal
+apps/api/dev.db-shm
+
+# Caches the old code created (gone after task 2 but still tracked-ignored)
+apps/api/.cache/
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
+
+docs/
